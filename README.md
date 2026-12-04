@@ -44,7 +44,7 @@ Owner of packages <code>Laravel monitoring</code> and <code>Nginx monitoring</co
 ## <img src="https://i.imgur.com/g4uAchW.gif" width="30" /> ABOUT ME
 💬 Ask me anything: <a href="https://chillwithsu.com/">chillwithsu.com</a>
 ## Quote of the day:
-<em>&quot;Perplexity is the beginning of knowledge.&quot;</em> <br>
-— Kahlil Gibran
+<em>&quot;A single thread doesn't make a cloth, a single tree doesn't make a forest.&quot;</em> <br>
+— Tibetan Proverb
 
 ⚡ Fun fact: <em><strong>No pain, no gain</strong></em>
